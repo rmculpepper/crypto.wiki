@@ -5,6 +5,15 @@
 
 # Digests
 
+[Cryptographic hash functions](https://en.wikipedia.org/wiki/Cryptographic_hash_function)
+- [SHA-1](https://en.wikipedia.org/wiki/SHA-1)
+- [SHA-2](https://en.wikipedia.org/wiki/SHA-2)
+  - nice table with output size, block size, internal state size for MD5, SHA-0, SHA-1, SHA-2, and SHA-3
+- [SHA-3 (Keccak)](https://en.wikipedia.org/wiki/SHA-3)
+  - SHAKE128 and SHAKE256 are XOFs
+- [BLAKE, BLAKE2](https://en.wikipedia.org/wiki/BLAKE_(hash_function))
+  - BLAKE2X is XOF (extensible-output function)
+
 # MACs
 
 [Message authentication codes](https://en.wikipedia.org/wiki/Message_authentication_code)
