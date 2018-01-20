@@ -29,6 +29,11 @@
 
 # Ciphers
 
+- [AES](https://en.wikipedia.org/wiki/Advanced_Encryption_Standard)
+  - same params apply to Twofish, Serpent, and other AES finalists
+- [Salsa20, Chacha20](https://en.wikipedia.org/wiki/Salsa20)
+  - see also [DJB's page](https://cr.yp.to/snuffle.html)
+
 # Cipher Modes
 
 - [ECB, CBC, CFB, OFB, CTR](https://en.wikipedia.org/wiki/Block_cipher_mode_of_operation)
