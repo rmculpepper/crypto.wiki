@@ -13,6 +13,9 @@
   - SHAKE128 and SHAKE256 are XOFs
 - [BLAKE, BLAKE2](https://en.wikipedia.org/wiki/BLAKE_(hash_function))
   - BLAKE2X is XOF (extensible-output function)
+- old
+  - [RIPEMD](https://en.wikipedia.org/wiki/RIPEMD)
+  - [GOST](https://en.wikipedia.org/wiki/GOST_(hash_function))
 
 # MACs
 
