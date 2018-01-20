@@ -48,7 +48,7 @@
   - tag may be *truncated* to 128, 120, 112, 104, or 96 bits (or even 64 or 32)
   - requires 128-bit block cipher
   - recommends 96-bit IV/nonce
-- [EAX](https://en.wikipedia.org/wiki/EAX_mode) - AEAD, stream
+- [EAX](https://en.wikipedia.org/wiki/EAX_mode) - AEAD, stream, nonce
 
 - unsupported
   - [CWC](https://en.wikipedia.org/wiki/CWC_mode)
