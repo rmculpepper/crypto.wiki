@@ -1,18 +1,15 @@
 # Interfaces
 
-- remove random-impl --- no point
 - libcrypto factory by default?
 - fix encrypt/decrypt for AEAD ciphers
 - add `#:key` option to digest (blake, etc) --- if I can test it, anyway
 - remove cipher-get-output-size
 - reflection:
   - can sign with pad/digest combo?
-- support keyed digest algos (BLAKE)
 
 pk sign padding: PSS "requires" saltlength param
-- `'pss` = max length OR digest size
-  - max: https://github.com/pyca/cryptography/issues/3008
 - add `'(pss <saltlength>)` pad mode
+- max size: https://github.com/pyca/cryptography/issues/3008
 
 pk sign as PKCS1 DigestInfo?
 
