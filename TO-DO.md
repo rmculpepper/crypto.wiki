@@ -9,6 +9,7 @@
 - remove cipher-get-output-size
 - reflection:
   - can sign with pad/digest combo?
+- protect unsafe method names
 
 pk sign padding: PSS "requires" saltlength param
 - add `'(pss <saltlength>)` pad mode
