@@ -1,5 +1,6 @@
 # Interfaces
 
+- straighten out methods eg `aead?`, `get-block-size`, etc
 - cipherinfo records
 - rkt/padding: delete dead code, raise exn on fail
 - libcrypto factory by default?
