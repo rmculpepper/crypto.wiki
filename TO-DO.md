@@ -1,5 +1,6 @@
 # Interfaces
 
+- add factory-version
 - straighten out methods eg `aead?`, `get-block-size`, etc
 - libcrypto factory by default?
 - add `#:key` option to digest (blake, etc) --- if I can test it, anyway
@@ -15,6 +16,7 @@ pk sign as PKCS1 DigestInfo?
 
 # Nettle
 
+- check rsa_pss actually available
 - add pkey RSA PSS support
 - add pkey RSA OAEP support? (need rkt impl of OAEP)
 
