@@ -14,6 +14,10 @@ pk sign padding: PSS "requires" saltlength param
 
 pk sign as PKCS1 DigestInfo?
 
+# Misc impl
+
+- factor out pk write-key etc
+
 # Nettle
 
 - check rsa_pss actually available
