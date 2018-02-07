@@ -1,10 +1,8 @@
 # Interfaces
 
 - add factory-version, factory-print-info
-- libcrypto factory by default?
+- fix KDF interface
 - add `#:key` option to digest (blake, etc) --- if I can test it, anyway
-- reflection:
-  - can sign with pad/digest combo?
 - protect unsafe method names
 
 pk sign padding: PSS "requires" saltlength param
