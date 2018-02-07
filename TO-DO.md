@@ -15,12 +15,9 @@ pk sign as PKCS1 DigestInfo?
 
 # Misc impl
 
-- factor out pk write-key etc
-
 # Nettle
 
 - check rsa_pss actually available
-- add pkey RSA PSS support
 - add pkey RSA OAEP support? (need rkt impl of OAEP)
 
 # GCrypt
@@ -28,4 +25,3 @@ pk sign as PKCS1 DigestInfo?
 - add PSS saltlen support (needs gcrypt >= 1.7.0)
   - https://lwn.net/Articles/684508/
 - shake128 digest has no fixed length
-- OCB mode gives "Invalid Length" error
