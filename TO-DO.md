@@ -1,7 +1,6 @@
 # Interfaces
 
 - add factory-version
-- straighten out methods eg `aead?`, `get-block-size`, etc
 - libcrypto factory by default?
 - add `#:key` option to digest (blake, etc) --- if I can test it, anyway
 - reflection:
