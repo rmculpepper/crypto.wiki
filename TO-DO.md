@@ -1,6 +1,6 @@
 # Interfaces
 
-- add factory-version
+- add factory-version, factory-print-info
 - libcrypto factory by default?
 - add `#:key` option to digest (blake, etc) --- if I can test it, anyway
 - reflection:
