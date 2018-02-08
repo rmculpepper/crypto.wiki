@@ -14,7 +14,6 @@ pk sign as PKCS1 DigestInfo?
 # Misc impl
 
 - use gmp pkg for nettle?
-- better behavior when library not available
 
 # Nettle
 
