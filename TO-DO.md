@@ -13,6 +13,8 @@ pk sign as PKCS1 DigestInfo?
 
 # Misc impl
 
+- better behavior when library not available
+
 # Nettle
 
 - check rsa_pss actually available
