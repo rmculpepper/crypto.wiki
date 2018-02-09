@@ -14,6 +14,7 @@ pk sign as PKCS1 DigestInfo?
 # Misc impl
 
 - use gmp pkg for nettle?
+- add libsodium?
 
 # Nettle
 
