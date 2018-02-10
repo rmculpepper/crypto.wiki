@@ -2,6 +2,7 @@
 
 - audit error messages
   - use `internal-error`
+  - pk-key `about`
   - prune extraneous detail
   - no secret data
 - add factory-version
