@@ -1,7 +1,6 @@
 # Interfaces
 
-- add factory-version, factory-print-info
-- fix KDF interface
+- add factory-version
 - add `#:key` option to digest (blake, etc) --- if I can test it, anyway
 - protect unsafe method names
 
@@ -14,11 +13,9 @@ pk sign as PKCS1 DigestInfo?
 # Misc impl
 
 - use gmp pkg for nettle?
-- add libsodium?
 
 # Nettle
 
-- check rsa_pss actually available
 - add pkey RSA OAEP support? (need rkt impl of OAEP)
 
 # GCrypt
