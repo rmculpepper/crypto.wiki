@@ -1,6 +1,7 @@
 # Interfaces
 
 - audit error messages
+  - use `internal-error`
   - prune extraneous detail
   - no secret data
 - add factory-version
