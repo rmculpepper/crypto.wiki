@@ -2,7 +2,7 @@
 - [OpenSSL/libcrypto](https://www.openssl.org/docs/manmaster/man3/)
 - [Nettle](https://www.lysator.liu.se/~nisse/nettle/nettle.html)
 - [GCrypt](https://www.gnupg.org/documentation/manuals/gcrypt/)
-- [Sodium](https://download.libsodium.org/doc/)
+- [Sodium](https://download.libsodium.org/doc/) - also [github page](https://github.com/jedisct1/libsodium)
 
 # Digests
 
