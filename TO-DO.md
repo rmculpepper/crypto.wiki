@@ -1,10 +1,5 @@
 # Interfaces
 
-- audit error messages
-  - use `internal-error`
-  - pk-key `about`
-  - prune extraneous detail
-  - no secret data
 - add factory-version
 - add `#:key` option to digest (blake, etc) --- if I can test it, anyway
 - protect unsafe method names
