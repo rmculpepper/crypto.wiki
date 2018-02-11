@@ -17,6 +17,7 @@ pk sign as PKCS1 DigestInfo?
 
 # Misc impl
 
+- move auth tag size check to `new-ctx` in common
 - libcrypto: other standard output formats
 - implement alist/hash format for `pk-key<->datum`
 - add `spec-like?` for `get-impl`, etc
