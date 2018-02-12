@@ -8,14 +8,9 @@ pk sign padding: PSS "requires" saltlength param
 - add `'(pss <saltlength>)` pad mode
 - max size: https://github.com/pyca/cryptography/issues/3008
 
-pk sign as PKCS1 DigestInfo?
-
 # Misc impl
 
-- move auth tag size check to `new-ctx` in common
 - libcrypto: other standard output formats
-- implement alist/hash format for `pk-key<->datum`
-- add `spec-like?` for `get-impl`, etc
 - use gmp pkg for nettle?
 
 # Nettle
