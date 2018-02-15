@@ -1,7 +1,10 @@
 # Interfaces
 
+- add `crypto/all`, `all-factories`, `use-all-crypto-factories!` for convenience (but what order?)
+- digests
+  - support keys (eg blake)
+  - support XOFs
 - add factory-version
-- add `#:key` option to digest (blake, etc) --- if I can test it, anyway
 - protect unsafe method names
 
 pk sign padding: PSS "requires" saltlength param
