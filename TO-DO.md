@@ -14,7 +14,6 @@ pk sign padding: PSS "requires" saltlength param
 # Misc impl
 
 - libcrypto: other standard output formats
-- use gmp pkg for nettle?
 
 # Nettle
 
