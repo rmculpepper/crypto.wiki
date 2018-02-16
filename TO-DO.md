@@ -1,6 +1,6 @@
 # Interfaces
 
-- add `crypto/all`, `all-factories`, `use-all-crypto-factories!` for convenience (but what order?)
+- lazy loading for crypto factories?
 - digests
   - support keys (eg blake)
   - support XOFs
