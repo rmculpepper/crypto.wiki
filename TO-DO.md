@@ -1,10 +1,8 @@
 # Interfaces
 
-- lazy loading for crypto factories?
 - digests
   - support XOFs
 - add factory-version, version comparison, etc
-- protect unsafe method names
 
 pk sign padding: PSS "requires" saltlength param
 - add `'(pss <saltlength>)` pad mode
@@ -14,6 +12,8 @@ pk sign padding: PSS "requires" saltlength param
 
 - find and add more providers
 - double-check library initialization
+- lazy loading for crypto factories?
+- protect unsafe method names
 
 ## libcrypto
 
