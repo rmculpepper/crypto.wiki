@@ -3,6 +3,7 @@
 - [Nettle](https://www.lysator.liu.se/~nisse/nettle/nettle.html)
 - [GCrypt](https://www.gnupg.org/documentation/manuals/gcrypt/)
 - [Sodium](https://download.libsodium.org/doc/) - also [github page](https://github.com/jedisct1/libsodium)
+- [Botan](https://botan.randombit.net/manual/contents.html)
 
 # Digests
 
