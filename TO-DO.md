@@ -2,7 +2,7 @@
 
 - digests
   - support XOFs
-- add factory-version, version comparison, etc
+- more consistent handling of EC curve aliases
 
 pk sign padding: PSS "requires" saltlength param
 - add `'(pss <saltlength>)` pad mode
