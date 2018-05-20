@@ -44,14 +44,19 @@
   - TAGLEN affects nonce, so must be set before encrypt/decrypt
   - 3 versions, latest is [OCB3](https://tools.ietf.org/html/rfc7253)
   - requires 128-bit block cipher
-- [CCM](https://en.wikipedia.org/wiki/CCM_mode) - AEAD, stream, nonce
-  - [a critique](http://web.cs.ucdavis.edu/~rogaway/papers/ccm.pdf)
 - [GCM](https://en.wikipedia.org/wiki/Galois/Counter_Mode) - AEAD, stream, nonce
   - tag may be *truncated* to 128, 120, 112, 104, or 96 bits (or even 64 or 32)
   - requires 128-bit block cipher
   - recommends 96-bit IV/nonce
 - [EAX](https://en.wikipedia.org/wiki/EAX_mode) - AEAD, stream, nonce
-
 - unsupported
+  - [CCM](https://en.wikipedia.org/wiki/CCM_mode) - AEAD, stream, nonce
+    - [a critique](http://web.cs.ucdavis.edu/~rogaway/papers/ccm.pdf)
   - [CWC](https://en.wikipedia.org/wiki/CWC_mode)
   - [IAPM](https://en.wikipedia.org/wiki/IAPM_(mode))
+
+# Password Hashing
+
+- [PHC spec](https://github.com/P-H-C/phc-string-format/blob/master/phc-sf-spec.md)
+- [Passlib](https://passlib.readthedocs.io/en/stable/)
+
