@@ -55,6 +55,14 @@
   - [CWC](https://en.wikipedia.org/wiki/CWC_mode)
   - [IAPM](https://en.wikipedia.org/wiki/IAPM_(mode))
 
+# Public-key crypto
+
+EdDSA, curve 25519, etc
+- https://en.wikipedia.org/wiki/EdDSA
+- [EdDSA rfc8032](https://tools.ietf.org/html/rfc8032)
+- [EdDSA / Ed25519](https://tools.ietf.org/html/draft-josefsson-eddsa-ed25519-03)
+- [Elliptic curves for security rfc7748](https://tools.ietf.org/html/rfc7748)
+
 # Password Hashing
 
 - [PHC spec](https://github.com/P-H-C/phc-string-format/blob/master/phc-sf-spec.md)
