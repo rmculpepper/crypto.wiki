@@ -23,3 +23,4 @@ The private key file does not contain the public key.
 - https://tools.ietf.org/html/draft-josefsson-pkix-eddsa-04 (dead?)
 - https://www.davidb.org/post/key-formats/
 - https://tools.ietf.org/html/rfc8032 (EdDSA)
+- https://github.com/briansmith/ring/issues/224 (what to do about eddsa?)
