@@ -37,6 +37,7 @@ pk sign padding: PSS "requires" saltlength param
 
 # Long term / Far out / Unlikely
 
+- encrypted pkcs8 support: [rfc5958](https://tools.ietf.org/html/rfc5958)
 - password hashing, storage, validation (cf passlib?) (not just raw kdfs)
 - key management (PKCS_?), etc?
 
