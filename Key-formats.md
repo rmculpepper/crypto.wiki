@@ -6,7 +6,7 @@
 # EdDSA
 
 References:
-- https://tools.ietf.org/html/draft-ietf-curdle-pkix-07
+- https://tools.ietf.org/html/draft-ietf-curdle-pkix-10
 
 generated with openssl 1.1.1pre7:
 
