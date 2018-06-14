@@ -62,6 +62,8 @@ EdDSA, curve 25519, etc
 - [EdDSA rfc8032](https://tools.ietf.org/html/rfc8032)
 - [EdDSA / Ed25519](https://tools.ietf.org/html/draft-josefsson-eddsa-ed25519-03)
 - [Elliptic curves for security rfc7748](https://tools.ietf.org/html/rfc7748)
+- https://github.com/openssl/openssl/issues/2048
+- https://github.com/openssl/openssl/issues/487 support for EdDSA (Ed25519 & Ed448)
 
 # Password Hashing
 
