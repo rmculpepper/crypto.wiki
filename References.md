@@ -70,3 +70,10 @@ EdDSA, curve 25519, etc
 - [PHC spec](https://github.com/P-H-C/phc-string-format/blob/master/phc-sf-spec.md)
 - [Passlib](https://passlib.readthedocs.io/en/stable/)
 
+----
+# Misc, implementation
+
+- using ECDH in gcrypt (not documented!)
+  - https://github.com/keybase/keybase-issues/issues/1738
+  - https://git.libssh.org/projects/libssh.git/tree/src/ecdh_gcrypt.c
+  - https://github.com/PayalAnand/gnupg-ecc/issues/1
