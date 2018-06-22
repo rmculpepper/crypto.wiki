@@ -1,6 +1,5 @@
 # Implementation
 
-- default direct generate-key = generate-params then generate-key
 - EC, check public key validity (eg point on curve)
 - error functions
   - `impl-error` => "<who>: implementation limitation: <msg>"
