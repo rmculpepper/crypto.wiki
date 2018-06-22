@@ -23,3 +23,7 @@ Usually, if a mutable datum (eg a bytestring) is passed to an operation, no refe
 
 - `datum->pk-key` and impls should copy key (especially for `rkt-{private,public,params}` format)
 - ctx results: digest, hmac, cipher, ...? (especially rkt impls)
+
+# Don't trust size of bytestrings
+
+- `compute-secret`
