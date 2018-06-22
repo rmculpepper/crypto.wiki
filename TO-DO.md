@@ -1,14 +1,6 @@
-# Interfaces
-
-- digests
-  - support XOFs
-
-pk sign padding: PSS "requires" saltlength param
-- add `'(pss <saltlength>)` pad mode
-- max size: https://github.com/pyca/cryptography/issues/3008
-
 # Implementation
 
+- default direct generate-key = generate-params then generate-key
 - EC, check public key validity (eg point on curve)
 - error functions
   - `impl-error` => "<who>: implementation limitation: <msg>"
@@ -31,6 +23,14 @@ pk sign padding: PSS "requires" saltlength param
 - add PSS saltlen support (needs gcrypt >= 1.7.0)
   - https://lwn.net/Articles/684508/
 - shake128 digest has no fixed length
+
+# Interfaces
+
+- digests
+  - support XOFs
+- pk sign padding: PSS "requires" saltlength param
+  - add `'(pss <saltlength>)` pad mode
+  - max size: https://github.com/pyca/cryptography/issues/3008
 
 # Testing
 
