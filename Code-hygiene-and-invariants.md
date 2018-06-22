@@ -26,4 +26,5 @@ Usually, if a mutable datum (eg a bytestring) is passed to an operation, no refe
 
 # Don't trust size of bytestrings
 
+- `read-key`
 - `compute-secret`
