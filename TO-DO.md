@@ -9,6 +9,9 @@ pk sign padding: PSS "requires" saltlength param
 
 # Implementation
 
+- EC, check public key validity (eg point on curve)
+- error functions
+  - `impl-error` => "<who>: implementation limitation: <msg>"
 - find and add more providers
 - double-check library initialization
 - lazy loading for crypto factories?
