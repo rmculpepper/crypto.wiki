@@ -2,7 +2,6 @@
 
 - digests
   - support XOFs
-- more consistent handling of EC curve aliases
 
 pk sign padding: PSS "requires" saltlength param
 - add `'(pss <saltlength>)` pad mode
@@ -18,6 +17,7 @@ pk sign padding: PSS "requires" saltlength param
 ## libcrypto
 
 - other standard output formats
+- scrypt, other KDFs?
 
 ## Nettle
 
