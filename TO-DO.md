@@ -3,6 +3,7 @@
 - EC, check public key validity (eg point on curve)
 - error functions
   - `impl-error` => "<who>: implementation limitation: <msg>"
+- deterministic ECDSA?
 - find and add more providers
 - double-check library initialization
 - lazy loading for crypto factories?
