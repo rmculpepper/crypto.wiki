@@ -1,6 +1,5 @@
 # Implementation
 
-- EC, check public key validity (eg point on curve)
 - error functions
   - `impl-error` => "<who>: implementation limitation: <msg>"
 - deterministic ECDSA?
