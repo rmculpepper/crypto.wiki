@@ -7,6 +7,7 @@
 - double-check library initialization
 - lazy loading for crypto factories?
 - protect unsafe method names
+- CMS asn1?
 
 ## libcrypto
 
