@@ -1,5 +1,9 @@
 # Implementation
 
+- add exn tests to make sure
+  - KDF errors don't produce zero key!
+  - unauthenticated decryption yields no data (?)
+- change make-decrypt-context to buffer data by default for AEAD
 - deterministic ECDSA?
 - find and add more providers
 - double-check library initialization
@@ -10,7 +14,6 @@
 ## libcrypto
 
 - other standard output formats
-- scrypt, other KDFs?
 
 ## Nettle
 
