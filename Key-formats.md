@@ -1,7 +1,3 @@
-# PKCS 8
-
-- https://tools.ietf.org/html/rfc5958 (updates pkcs8)
-
 
 # EdDSA
 
@@ -24,3 +20,20 @@ The private key file does not contain the public key.
 - https://www.davidb.org/post/key-formats/
 - https://tools.ietf.org/html/rfc8032 (EdDSA)
 - https://github.com/briansmith/ring/issues/224 (what to do about eddsa?)
+
+----
+# Key Storage, Key Management
+
+- https://crypto.stackexchange.com/questions/3481/secure-private-key-storage
+- https://csrc.nist.gov/projects/key-management
+- PKCS 8
+  - https://tools.ietf.org/html/rfc5958 (updates pkcs8)
+  - https://tools.ietf.org/html/rfc5959
+  - https://tools.ietf.org/html/rfc6162
+- PKCS 12 aka PFX
+  - https://www.openssl.org/docs/manmaster/man1/pkcs12.html
+  - ANTI: https://www.cs.auckland.ac.nz/~pgut001/pubs/pfx.html
+  - https://en.wikipedia.org/wiki/PKCS_12
+- https://www.gnu.org/software/gnu-crypto/draft-keyring.html
+- PKCS 5 (password-based stuff)
+  - https://tools.ietf.org/html/rfc8018
