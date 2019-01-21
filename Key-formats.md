@@ -30,6 +30,7 @@ The private key file does not contain the public key.
   - https://tools.ietf.org/html/rfc5958 (updates pkcs8)
   - https://tools.ietf.org/html/rfc5959
   - https://tools.ietf.org/html/rfc6162
+  - https://www.openssl.org/docs/man1.1.0/apps/pkcs8.html
 - PKCS 12 aka PFX
   - https://www.openssl.org/docs/manmaster/man1/pkcs12.html
   - ANTI: https://www.cs.auckland.ac.nz/~pgut001/pubs/pfx.html
