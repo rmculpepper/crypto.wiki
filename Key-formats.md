@@ -38,3 +38,6 @@ The private key file does not contain the public key.
 - https://www.gnu.org/software/gnu-crypto/draft-keyring.html
 - PKCS 5 (password-based stuff)
   - https://tools.ietf.org/html/rfc8018
+- Key management
+  - https://en.wikipedia.org/wiki/Key_management
+  - https://www.owasp.org/index.php/Key_Management_Cheat_Sheet
