@@ -27,6 +27,8 @@
 
 # Interfaces
 
+- MAC
+- KEM
 - digests
   - support XOFs
 - pk sign padding: PSS "requires" saltlength param
