@@ -1,6 +1,6 @@
 
-Notes on various cryptographic algorithms. (Notes on specific implementations
-are out of scope.)
+Notes on various cryptographic algorithms, including links to standards.
+(Notes on specific implementations are out of scope.)
 
 Properties of interest:
 - "truncation"
