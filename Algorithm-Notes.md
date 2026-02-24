@@ -295,6 +295,9 @@ Variants:
 
 [DetK-DSA-RFC]: https://datatracker.ietf.org/doc/html/rfc6979
 
+----------------------------------------
+# Data Formats
+
 ## ASN.1 Specifications
 
 - [SEC1]: OIDs, ECDomainParameters, ECPrivateKey
@@ -303,6 +306,11 @@ Variants:
 - [AsymKeyPackages]: OneAsymmetricKey, PrivateKeyInfo v2
 
 [RFC 8410]: https://datatracker.ietf.org/doc/html/rfc8410
+
+## Password hashes
+
+- [Passlib](https://passlib.readthedocs.io/en/stable/)
+- [PHC spec](https://github.com/P-H-C/phc-string-format/blob/master/phc-sf-spec.md)
 
 ------------------------------------------------------------
 # References
