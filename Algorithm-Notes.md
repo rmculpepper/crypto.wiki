@@ -75,6 +75,7 @@ Other digests:
 | CMAC | formerly "OMAC1" | [SP 800-38B]                           |
 | KMAC | "Keccak MAC"     | [SP 800-185] §4                        |
 | GMAC | "Galois MAC"     | [SP 800-38D]                           |
+| UMAC | "Universal MAC"  | [UMAC-RFC]                             |
 
 KMAC:
 - Inputs:
@@ -93,6 +94,7 @@ Names and history:
   - refinement "OMAC1" became standardized as "CMAC (Cipher-based MAC)"
 
 [HMAC-RFC]: https://datatracker.ietf.org/doc/html/rfc2104
+[UMAC-RFC]: https://datatracker.ietf.org/doc/html/rfc4418
 
 ----------------------------------------
 # Block Ciphers
