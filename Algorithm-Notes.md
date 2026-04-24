@@ -278,6 +278,105 @@ Result depends on all inputs, including `L`, so truncation is not allowed.
 ----------------------------------------
 # KEMs (Key Encapsulation Mechanisms)
 
+| KEM        | Links         |
+|------------|---------------|
+| RSA-KEM    | [RSAKEM-RFC]  |
+| DH-KEM     | [DHKEM-RFC]   |
+| RSASVE-KEM | [SP 800-227]  |
+| ECDH-KEM   | [SP 800-227]  |
+| ML-KEM     | [FIPS 203]    |
+| X-Wing     | [XWING-Draft] |
+
+- [SP 800-227]
+  - key establishment: key transport or key agreement
+  - key agreement: both parties contribute to shared secret
+  - key transport: one party generates secret, sends to other
+  - Definition of KEM encompasses both?
+  - Can use any KEM for *key agreement* by running twice, once in each
+    direction, and combining secrets with KDF.
+
+## ECDH-KEM [SP 800-227] §5.1.1
+
+- Alice has "static" keypair `(privA, pubA)`. Bob knows Alice's public key.
+- Bob computes `(secret, ephpubB) = encapsulate(pubA)`.
+- Bob transmits `ephpubB` to Alice.
+- Alice computes `secret = decapsulate(privA, ephpubB)`.
+
+Encapsulation:
+
+    encapsulate(pubA) =
+      let (ephprivB, ephpubB) = generate-keypair
+      let secret = ECDH(ephprivB, pubA)
+      return (secret, ephpubB)
+
+Decapsulation:
+
+    decapsulate(privA, ephpubB) =
+      let secret = ECDH(privA, ephpubB)
+      return secret
+
+This description does not include a hash/KDF step.
+
+## RSASVE-KEM [SP 800-227] §5.1.2
+
+- Alice has "static" keypair `(privA, pubA)`. Bob knows Alice's public key.
+- Bob computes `(secret, enc) = encapsulate(pubA)`.
+- Bob transmits `enc` to Alice.
+- Alice computes `secret = decapsulate(privA, enc)`.
+
+Encapsulation:
+
+    encapsulate(pubA) =
+      let secret = random(nbits)      // nbits is length of public key pubA
+      let enc = RSAEP(pubA, secret)   // raw encryption, no padding
+      return (secret, enc)
+
+Decapsulation:
+
+    decapsulate(privA, enc) =
+      let secret = RSADP(privA, enc)
+      return secret
+
+This description does not include a hash/KDF step.
+
+## RSA-KEM [RSAKEM-RFC]
+
+Parameters: `KDF`, `secretlen`
+
+Encapsulation:
+
+    encapsulate(pubA) =
+      let Z = random(nbits)     // nbits is length of public key pubA
+      let enc = RSAEP(pubA, Z)  // raw encryption, no padding
+      let secret = KDF(Z, secretlen)
+      return (secret, enc)
+
+Decapsulation:
+
+    decapsulate(privA, enc) =
+      let Z = RSADP(privA, enc)
+      let secret = KDF(Z, secretlen)
+      return secret
+
+The application of RSA-KEM to CMS uses an additional KDF to generate a KEK, and
+uses the KEK to wrap a (randomly generated) CEK/DEK.
+
+## DH-KEM [DHKEM-RFC]
+
+Section 4 summarizes extended KEM interface.
+
+Parameters: `KDF`; DH group with `DH` producing secret of length `dhlen`
+
+## ML-KEM
+
+
+| KEM         | Pub/Enc Key | Priv/Dec Key | Enc Data Size | Dec Data Size |
+|-------------|-------------|--------------|---------------|---------------|
+| ML-KEM-512  | 800         | 1632         | 768           | 32            |
+| ML-KEM-768  | 1184        | 2400         | 1088          | 32            |
+| ML-KEM-1024 | 1568        | 3168         | 1568          | 32            |
+
+
 ----------------------------------------
 # Public Key Cryptography
 
@@ -362,6 +461,9 @@ Other documents:
 [SafeCurves]: https://safecurves.cr.yp.to/
 [ECX-RFC]: https://datatracker.ietf.org/doc/html/rfc7748
 [EdDSA-RFC]: https://datatracker.ietf.org/doc/html/rfc8032
+[RSAKEM-RFC]: https://datatracker.ietf.org/doc/html/rfc9690
+[DHKEM-RFC]: https://datatracker.ietf.org/doc/html/rfc9180
+[XWING-Draft]: https://datatracker.ietf.org/doc/draft-connolly-cfrg-xwing-kem/
 
 [FIPS 81]: https://doi.org/10.6028/NBS.FIPS.81
 [FIPS 180-4]: https://doi.org/10.6028/NIST.FIPS.180-4
@@ -370,6 +472,7 @@ Other documents:
 [FIPS 197]: https://doi.org/10.6028/NIST.FIPS.197-upd1
 [FIPS 198]: https://doi.org/10.6028/NIST.FIPS.198-1
 [FIPS 202]: https://doi.org/10.6028/NIST.FIPS.202
+[FIPS 203]: https://csrc.nist.gov/pubs/fips/203/final
 
 [SP 800-38A]: https://doi.org/10.6028/NIST.SP.800-38A
 [SP 800-38B]: https://doi.org/10.6028/NIST.SP.800-38B
