@@ -69,13 +69,15 @@ Other digests:
 ----------------------------------------
 # MACs
 
-| MAC  | Notes            | Links                                  |
-|------|------------------|----------------------------------------|
-| HMAC | truncation ok    | [HMAC-RFC], [FIPS 198-1], [SP 800-224] |
-| CMAC | formerly "OMAC1" | [SP 800-38B]                           |
-| KMAC | "Keccak MAC"     | [SP 800-185] §4                        |
-| GMAC | "Galois MAC"     | [SP 800-38D]                           |
-| UMAC | "Universal MAC"  | [UMAC-RFC]                             |
+| MAC      | Notes            | Links                                  |
+|----------|------------------|----------------------------------------|
+| HMAC     | truncation ok    | [HMAC-RFC], [FIPS 198-1], [SP 800-224] |
+| CMAC     | formerly "OMAC1" | [SP 800-38B]                           |
+| KMAC     | "Keccak MAC"     | [SP 800-185] §4                        |
+| GMAC     | "Galois MAC"     | [SP 800-38D]                           |
+| UMAC     | "Universal MAC"  | [UMAC-RFC]                             |
+| Poly1305 | one-time         | [CHACHA20-POLY1305-RFC]                |
+| Blake2   |                  | [BLAKE2-Site]                          |
 
 KMAC:
 - Inputs:
