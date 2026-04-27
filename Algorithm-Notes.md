@@ -79,6 +79,19 @@ Other digests:
 | Poly1305 | one-time         | [CHACHA20-POLY1305-RFC]                |
 | Blake2   |                  | [BLAKE2-Site]                          |
 
+HMAC:
+- Inputs:
+  - `K` -- key, recommend at least Houtlen bytes; pre-hash if longer than Hblocklen bytes
+  - `text` -- input
+- The result is Houtlen bytes. Truncation allowed (RFC has advice).
+
+CMAC:
+- Parameters: block cipher
+- Inputs:
+  - `K` -- key for block cipher
+  - `M` -- input, may be empty
+- The result is blocklen bytes, may be truncated.
+
 KMAC:
 - Inputs:
   - `K` -- key, may be empty (but not "approved" if shorter than security strength)
@@ -86,6 +99,15 @@ KMAC:
   - `L` -- output length in bits
   - `S` -- optional customization, missing = empty
 - The result depends on all inputs, including `L`, so truncation is not allowed.
+  - In particular, KMAC{128,256} does not agree with KMAC-XOF at same sizes.
+
+GMAC:
+- Defined as GCM with empty plaintext/ciphertext, only AAD.
+
+Poly1305:
+- "One-time" authenticator -- that is, must not reuse key!
+- Inputs: `K` (32-byte key), `M` message
+- Output: 16-byte auth tag; spec for Chacha20-Poly1305 forbids truncation
 
 Names and history:
 - CBC-MAC: "has security deficiencies" [SP 800-38B]
